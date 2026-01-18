@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Article Generator | Transform URLs into Content</title>
+    <meta name="description" content="Generate high-quality articles from any URL instantly using AI power.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <div class="header">
+            <div class="logo">
+                <i data-lucide="zap"></i>
+                <span>Genni AI</span>
+            </div>
+            <h1>Article Generator</h1>
+            <p class="subtitle">Transform any web reference into a high-quality article in seconds.</p>
+        </div>
+
+        <div class="card">
+            <div class="input-group">
+                <label for="url-input">Reference URL</label>
+                <div class="input-wrapper">
+                    <i data-lucide="link" class="input-icon"></i>
+                    <input type="url" id="url-input" placeholder="https://example.com/source-article" required>
+                </div>
+            </div>
+
+            <button id="generate-btn" class="primary-btn">
+                <span class="btn-text">Generate Article</span>
+                <i data-lucide="arrow-right" class="btn-icon"></i>
+                <div class="loader" id="btn-loader"></div>
+            </button>
+
+            <div id="status-message" class="status-message hidden">
+                <i data-lucide="check-circle" class="success-icon"></i>
+                <span id="message-text">Request sent successfully!</span>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Powered by n8n & Antigravity</p>
+        </footer>
+    </main>
+
+    <script src="main.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
